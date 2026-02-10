@@ -1,0 +1,8 @@
+
+{
+  "name": "Nur Al-Islam (Islamic Life App)",
+  "description": "A comprehensive Islamic application featuring prayer times, Quran, Azkar, Tasbih, and community features with a beautiful modern UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
